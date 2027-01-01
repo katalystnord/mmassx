@@ -24,8 +24,16 @@
   </nav>
 </header>
 
-<!-- The news: one line, newest only -->
-<p class="news"><a href="#libraries">New: six more lists of known compounds to compare your peaks with, from fungi to lipids</a></p>
+<!-- The news: shown one at a time, in this order. Replace the last one with the highlights of the next release. -->
+<div class="news" id="news" role="region" aria-label="News">
+  <button type="button" id="news-back" aria-label="Previous news">&#8249;</button>
+  <ul>
+    <li class="on"><a href="#libraries">New: six more compound libraries, from fungi to lipids</a></li>
+    <li><a href="mMassX-manual.pdf">New: the manual, revised for mMassX 6.0.1</a></li>
+    <li><a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/changelog.md">mMassX 6: Python 3, more adducts, <sup>13</sup>C and <sup>15</sup>N labels, HMDB 5</a></li>
+  </ul>
+  <button type="button" id="news-next" aria-label="Next news">&#8250;</button>
+</div>
 
 <main id="top">
 <section class="hero">

@@ -208,3 +208,18 @@ fetch('https://api.github.com/repos/SCIENCE-OPEN/mmassx/releases/latest').then(r
     el('linux-text').textContent = 'One file for 64-bit Linux from about 2022 or newer. Make it executable, then start it.';
   }
 }).catch(() => {});
+
+// The news bar: one line at a time, changing every 7 seconds until an arrow is used.
+{
+  const bar = document.getElementById('news'), items = [...bar.querySelectorAll('li')];
+  let now = 0, timer = 0;
+  const show = n => {
+    items[now].classList.remove('on');
+    now = (n + items.length) % items.length;
+    items[now].classList.add('on');
+  };
+  document.getElementById('news-back').onclick = () => { clearInterval(timer); show(now - 1); };
+  document.getElementById('news-next').onclick = () => { clearInterval(timer); show(now + 1); };
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+    timer = setInterval(() => { if (!bar.matches(':hover, :focus-within')) show(now + 1); }, 7000);
+}
