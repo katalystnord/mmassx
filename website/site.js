@@ -172,11 +172,11 @@
 {
   const LIBRARIES = [
     ['HMDB', 'hmdb', 217879, 'Human metabolites'],
-    ['LOTUS', 'lotus', 148245, 'Natural products, with the organisms they were found in'],
+    ['LOTUS', 'lotus', 148245, 'Natural products and their source organisms'],
     ['ChEBI', 'chebi', 143621, 'Small molecules of biological interest'],
-    ['PubChemLite', 'pubchemlite', 71506, 'Drugs, food compounds, agrochemicals and contaminants'],
+    ['PubChemLite', 'pubchemlite', 71506, 'Drugs, foods, agrochemicals and contaminants'],
     ['LIPID MAPS', 'lipidmaps', 49883, 'Curated lipid structures'],
-    ['Fungi', 'fungi', 26179, 'Metabolites from mushrooms, molds and yeasts, with mycotoxins'],
+    ['Fungi', 'fungi', 26179, 'Mushrooms, molds and yeasts, with mycotoxins'],
     ['KEGG', 'kegg', 16863, 'Compounds of metabolic pathways'],
     ['SwissLipids', 'swisslipids', 10334, 'Lipid sum compositions such as PC(34:1)'],
   ];
