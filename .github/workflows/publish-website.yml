@@ -5,7 +5,7 @@ name: Publish website
 
 on:
   push:
-    branches: [master]
+    branches: [master, website]
     paths: ['website/**']
   workflow_dispatch:
 

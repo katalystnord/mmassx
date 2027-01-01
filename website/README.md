@@ -11,9 +11,17 @@ Plain HTML, CSS and JavaScript. There is no build step: open `index.html` in a b
 | `img/` | Screenshots of mMassX and the program's icon |
 | `fonts/` | Besley and Libre Franklin, served from here so that no visitor data goes to a font service |
 
-## Publishing it with GitHub Pages
+## Working on it
 
-1. In the repository, open Settings, then Pages, and set Source to "GitHub Actions".
+The working copy is the `website` branch of https://github.com/katalystnord/mmassx. Every push to that branch that changes `website/` updates https://katalystnord.github.io/mmassx/ within about a minute.
+
+To look at a change before pushing, open `index.html` in a browser, or run `python3 -m http.server -d website` and go to http://localhost:8000.
+
+## Publishing it from another repository
+
+After a merge, for example into SCIENCE-OPEN/mmassx:
+
+1. Open Settings, then Pages, and set Source to "GitHub Actions".
 2. Run the workflow "Publish website" from the Actions tab. After that it runs by itself whenever something in `website/` changes on `master`.
 
 The site then appears at https://science-open.github.io/mmassx/. A domain of your own can be added on the same Pages settings screen.
