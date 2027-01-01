@@ -75,6 +75,7 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 #formats li{padding:9px 0;border-bottom:1px solid var(--line)}
 #formats b{font-size:22px;color:var(--brass);margin-right:6px}
 #bars{margin-top:12px}
+#libraries p{max-width:none}
 
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .spectrum{background:#fff;color:#2a1410;border:1px solid #cfc8c5;padding:16px 20px 18px;box-shadow:5px 6px 12px #0004}

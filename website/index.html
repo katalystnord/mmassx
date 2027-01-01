@@ -25,7 +25,7 @@
 </header>
 
 <!-- The news: one line, newest only -->
-<p class="news"><a href="#libraries">New: six more compound libraries, from fungi to lipids, are ready to download</a></p>
+<p class="news"><a href="#libraries">New: six more lists of known compounds to compare your peaks with, from fungi to lipids</a></p>
 
 <main id="top">
 <section class="hero">
@@ -68,7 +68,7 @@
       <li>Correct the baseline and smooth, if needed</li>
       <li>Pick peaks and remove isotopes</li>
       <li>Calibrate against reference masses</li>
-      <li>Search a compound library, or digest a protein sequence</li>
+      <li>Compare the peaks with a list of known compounds, or with the peptides of a protein</li>
       <li>Match, and check the mass errors</li>
       <li>Annotate the peaks</li>
       <li>Create the analysis report</li>
@@ -81,7 +81,7 @@
   <div class="grid">
     <figure><a href="img/digest.webp"><img loading="lazy" src="img/digest.webp" alt="The Protein Digest panel" width="786" height="392"></a><figcaption><b>Protein Digest.</b> Peptides found in the spectrum turn green.</figcaption></figure>
     <figure><a href="img/match.webp"><img loading="lazy" src="img/match.webp" alt="The Match panel" width="673" height="312"></a><figcaption><b>Match.</b> The mass error of each match, ready for calibration.</figcaption></figure>
-    <figure><a href="img/compounds.webp"><img loading="lazy" src="img/compounds.webp" alt="The Compounds Search panel" width="1237" height="658"></a><figcaption><b>Compounds Search.</b> A whole library at once, with adducts and labeled variants.</figcaption></figure>
+    <figure><a href="img/compounds.webp"><img loading="lazy" src="img/compounds.webp" alt="The Compounds Search panel" width="1237" height="658"></a><figcaption><b>Compounds Search.</b> Peaks compared with thousands of known compounds; matches are green.</figcaption></figure>
     <figure><a href="img/formula.webp"><img loading="lazy" src="img/formula.webp" alt="The Mass to Formula panel" width="759" height="374"></a><figcaption><b>Mass to Formula.</b> 195.0877 at 5 ppm gives one answer, caffeine, and the isotope pattern agrees.</figcaption></figure>
     <figure><a href="img/calculator.webp"><img loading="lazy" src="img/calculator.webp" alt="The Mass Calculator panel" width="822" height="392"></a><figcaption><b>Mass Calculator.</b> The isotope pattern expected for that formula.</figcaption></figure>
     <figure><a href="img/massdefect.webp"><img loading="lazy" src="img/massdefect.webp" alt="The Mass Defect Plot panel" width="801" height="392"></a><figcaption><b>Mass Defect Plot.</b> Related compounds line up; Kendrick plots are included.</figcaption></figure>
@@ -91,7 +91,7 @@
 
 <section class="highlight">
   <div id="formats">
-    <h2>Opens your files</h2>
+    <h2>List of supported data formats</h2>
     <ul>
       <li><b>mzML</b></li><li><b>mzXML</b></li><li><b>mzData</b></li><li><b>MGF</b></li>
       <li><b>mSD</b> mMass documents</li><li><b>XY</b> plain text</li><li><b>FASTA</b> sequences</li>
@@ -99,9 +99,11 @@
     </ul>
   </div>
   <div id="libraries">
-    <h2>Knows your compounds</h2>
+    <h2>Compound libraries</h2>
+    <p>A compound library is a list of known substances with their chemical formulas. mMassX works out the mass each of them would show in your spectrum and compares it with your peaks. A peak at 195.088, for example, is suggested to be caffeine.</p>
+    <p>A mass can fit several substances with the same formula, so a match is a suggestion, not a proof. Choose the library that suits your sample:</p>
     <div id="bars"></div>
-    <p class="small">Compounds in each library on January 1, 2027. Each is a public dataset on Hugging Face, read and checked by mMassX; its page gives the source and license. Some compounds are in more than one library. mMassX 6.0.1 already comes with HMDB v5.</p>
+    <p class="small">The numbers show how many compounds each library contains (January 1, 2027). HMDB version 5 comes with mMassX 6.0.1. To add another, click its name, download the .xml file from Hugging Face, then choose Libraries, Compounds, Import in mMassX. The source and license are on each library's page.</p>
   </div>
 </section>
 
