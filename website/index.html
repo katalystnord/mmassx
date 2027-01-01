@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>mMassX</title>
-<meta name="claude:search" content="Website of mMassX, the free and open source mass spectrometry program that continues mMass. Visitors zoom into a real calculated spectrum, see the program at work, and download it. Deep red and brass, after the 1 Da weight in the program's icon.">
+<meta name="claude:search" content="Website of mMassX, the free and open source mass spectrometry program that continues mMass. Visitors zoom into a real calculated spectrum, see the program at work, and download it. White and gray with a red bar, and a brass weight as the icon.">
 <meta name="description" content="mMassX is free, open source software for viewing, processing and interpreting mass spectra. It continues mMass on Python 3.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="img/icon.png">
@@ -12,30 +12,69 @@
 <body>
 
 <header>
-  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="32" height="32">mMassX</a>
-  <nav>
-    <a href="#work">See it work</a>
-    <a href="#tools">Tools</a>
-    <a href="#libraries">Libraries</a>
-    <a href="#cite">Cite</a>
-    <a href="https://github.com/SCIENCE-OPEN/mmassx">GitHub</a>
-    <a class="get" href="#download">Download</a>
-  </nav>
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="40" height="40">mMassX</a>
+  <p>The open source software for mass spectrometry</p>
 </header>
+<nav>
+  <a href="#about">About</a>
+  <a href="#screenshots">Screenshots</a>
+  <a href="#tools">Tools</a>
+  <a href="#formats">Formats</a>
+  <a href="#libraries">Libraries</a>
+  <a href="#download">Download</a>
+  <a href="#cite">Cite</a>
+  <a href="https://github.com/SCIENCE-OPEN/mmassx">GitHub</a>
+</nav>
 
 <main id="top">
 <section class="hero">
-  <div class="intro">
-    <div>
-      <h1>Open a mass spectrum and work out what is in it</h1>
-      <p>mMassX is a free desktop program for viewing, processing and interpreting mass spectra. It is mMass, continued: the tool many labs already know, running on Python 3 and open to everyone.</p>
-      <p class="actions">
-        <a class="button" id="main-download" href="https://github.com/SCIENCE-OPEN/mmassx/releases/download/v6.0.1/mmassx-6.0.1.exe">Download for Windows</a>
-        <a href="#download">Linux, macOS and source</a>
-      </p>
+  <a class="shot" href="#screenshots"><img src="img/main.png" alt="mMassX showing a labeled spectrum, the matched peptides and the peak list" width="1440" height="860"></a>
+  <div>
+    <h1><img src="img/weight.webp" alt="" width="420" height="460">mMassX</h1>
+    <p>Mass Spectrum Analysis</p>
+    <div class="actions">
+      <a class="button" id="main-download" href="https://github.com/SCIENCE-OPEN/mmassx/releases/download/v6.0.1/mmassx-6.0.1.exe">Download for Windows</a>
+      <a class="button" href="#download">Linux and macOS</a>
     </div>
-    <img class="weight" src="img/weight.webp" alt="The mMass icon: a brass calibration weight marked 1 Da" width="420" height="460">
   </div>
+</section>
+
+<section id="about">
+  <div>
+    <p><b class="name">mMassX</b> is open source software for <b>viewing, processing and interpreting mass spectra</b>. It opens the common open formats, so it does not depend on the vendor of your instrument. It is free to use and runs on <b>Windows and Linux</b>, and from source on macOS.</p>
+    <p><b class="name">mMassX</b> continues <b>mMass</b>, which Martin Strohalm wrote in Prague from 2005 to 2013. The program now runs on Python 3, and its compound search has grown: more adducts, <b><sup>13</sup>C and <sup>15</sup>N labeled variants</b>, and far larger libraries.</p>
+    <p>It is made for working through individual spectra with care: <b>peptides and proteins, metabolites, lipids and natural products</b>. Every step shows its result in the spectrum straight away.</p>
+  </div>
+  <div>
+    <h2>A typical workflow</h2>
+    <ol>
+      <li>Open a spectrum</li>
+      <li>Correct the baseline and smooth, if needed</li>
+      <li>Pick peaks and remove isotopes</li>
+      <li>Calibrate against reference masses</li>
+      <li>Search a compound library, or digest a protein sequence</li>
+      <li>Match, and check the mass errors</li>
+      <li>Annotate the peaks</li>
+      <li>Create the analysis report</li>
+    </ol>
+  </div>
+</section>
+
+<section id="screenshots">
+  <h2>Screenshots</h2>
+  <div class="grid">
+    <figure><a href="img/main.png"><img src="img/main.png" alt="Main window with a labeled spectrum" width="1440" height="860"></a><figcaption><b>Main window.</b> A lysozyme digest with twelve matched peptides.</figcaption></figure>
+    <figure><a href="img/isotopes.png"><img src="img/isotopes.png" alt="One isotope pattern at m/z 1325.63" width="1036" height="740"></a><figcaption><b>Zoomed in.</b> One isotope pattern, with the monoisotopic peak labeled.</figcaption></figure>
+    <figure><a href="img/digest.png"><img src="img/digest.png" alt="Protein Digest panel with matched peptides in green" width="786" height="392"></a><figcaption><b>Protein Digest.</b> Peptides found in the spectrum turn green.</figcaption></figure>
+    <figure><a href="img/match.png"><img src="img/match.png" alt="Mass error plotted against m/z" width="673" height="312"></a><figcaption><b>Match.</b> The error of each match, ready for calibration.</figcaption></figure>
+    <figure><a href="img/formula.png"><img src="img/formula.png" alt="Mass to Formula: 195.0877 gives C8H10N4O2" width="759" height="374"></a><figcaption><b>Mass to Formula.</b> 195.0877 at 5 ppm gives one answer, the formula of caffeine.</figcaption></figure>
+    <figure><a href="img/calculator.png"><img src="img/calculator.png" alt="Isotopic pattern of C8H10N4O2" width="822" height="392"></a><figcaption><b>Mass Calculator.</b> The isotope pattern expected for that formula.</figcaption></figure>
+  </div>
+  <p class="small">The lysozyme spectrum is simulated.</p>
+</section>
+
+<section class="try">
+  <h2>Try it: zoom into a spectrum</h2>
   <figure class="spectrum">
     <div class="bar">
       <div role="group" aria-label="Zoom">
@@ -50,41 +89,8 @@
   </figure>
 </section>
 
-<section id="work">
-  <h2>From a raw spectrum to named peptides</h2>
-  <p class="lead">The same lysozyme digest in the program, with simulated noise added. Nothing here needs a script or a server.</p>
-  <figure class="wide">
-    <a href="img/main.png"><img src="img/main.png" alt="mMassX main window: documents and matched peptides on the left, labeled spectrum in the middle, peak list on the right" width="1440" height="860"></a>
-    <figcaption><b>Open the file.</b> Documents on the left, the spectrum in the middle, the peak list on the right. Peak picking and deisotoping leave twelve peaks, one for each peptide.</figcaption>
-  </figure>
-  <div class="three">
-    <figure>
-      <a href="img/isotopes.png"><img loading="lazy" src="img/isotopes.png" alt="Zoomed view of one isotope pattern at m/z 1325.63" width="1036" height="740"></a>
-      <figcaption><b>Zoom to the isotopes.</b> The monoisotopic peak is found and labeled with its mass and charge.</figcaption>
-    </figure>
-    <figure>
-      <a href="img/digest.png"><img loading="lazy" src="img/digest.png" alt="Protein Digest panel with matched peptides in green" width="786" height="392"></a>
-      <figcaption><b>Digest the protein.</b> Paste a sequence, choose an enzyme and modifications, and matched peptides turn green.</figcaption>
-    </figure>
-    <figure>
-      <a href="img/match.png"><img loading="lazy" src="img/match.png" alt="Match panel plotting mass error against m/z" width="673" height="312"></a>
-      <figcaption><b>Check the error.</b> See how far each match is off, then calibrate the spectrum from the same matches.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="caffeine">
-  <div>
-    <h2>One mass in, one formula out</h2>
-    <p>Type <i>m/z</i>&nbsp; 195.0877 into Mass to Formula with a 5 ppm tolerance. The composition rules leave a single answer: C<sub>8</sub>H<sub>10</sub>N<sub>4</sub>O<sub>2</sub>, the formula of caffeine.</p>
-    <p>Mass Calculator then draws the isotope pattern that formula should give, ready to compare with your own spectrum.</p>
-  </div>
-  <a href="img/formula.png"><img loading="lazy" src="img/formula.png" alt="Mass to Formula panel: 195.0877 gives C8H10N4O2 with an error of 0.2 ppm" width="759" height="374"></a>
-  <a href="img/calculator.png"><img loading="lazy" src="img/calculator.png" alt="Isotopic pattern of C8H10N4O2 with peaks at 195.09, 196.09 and 197.09" width="822" height="392"></a>
-</section>
-
 <section id="tools">
-  <h2>What is in the toolbox</h2>
+  <h2>Tools</h2>
   <div class="tools">
     <div><h3>Clean up spectra</h3><ul>
       <li>Baseline correction and smoothing</li><li>Peak picking, deisotoping, deconvolution</li><li>Linear, quadratic and cubic calibration</li><li>Saved presets and batch processing</li></ul></div>
@@ -95,12 +101,17 @@
     <div><h3>Calculate and compare</h3><ul>
       <li>Mass, formula and isotope pattern</li><li>Mass defect and Kendrick plots</li><li>Envelope fit and spectrum generator</li><li>Peak list comparison</li></ul></div>
   </div>
-  <h3>Files it reads</h3>
-  <p class="formats"><span>mzML</span><span>mzXML</span><span>mzData</span><span>MGF</span><span>mSD, the mMass format</span><span>Plain text (XY)</span><span>FASTA sequences</span><span>Bruker data on Windows, through Bruker's CompassXport</span></p>
+</section>
+
+<section id="formats">
+  <h2>Supported data formats</h2>
+  <ul>
+    <li>mzML (*.mzML)</li><li>mzXML (*.mzXML)</li><li>mzData (*.mzData)</li><li>Mascot Generic Format (*.mgf)</li><li>mMass documents (*.msd)</li><li>Plain text (*.xy, *.txt, *.asc)</li><li>FASTA sequences (*.fasta, *.fa)</li><li>Bruker (fid, *.baf, *.yep), on Windows with Bruker's CompassXport</li>
+  </ul>
 </section>
 
 <section id="libraries">
-  <h2>Compound libraries, tested with mMassX</h2>
+  <h2>Compound libraries</h2>
   <p class="lead">Each one is a public dataset on Hugging Face, read and checked by the program's own compound reader. Open a library to see its source, version and license.</p>
   <div id="bars"></div>
   <p class="small">Number of compounds in each library on January 1, 2027. The libraries overlap, so the numbers do not add up to a total. mMassX 6.0.1 already comes with HMDB v5.</p>
@@ -120,7 +131,7 @@
 </section>
 
 <section id="story">
-  <h2>Twenty years of one useful program</h2>
+  <h2>History</h2>
   <ol>
     <li><b>2005 to 2013</b>Martin Strohalm writes mMass in Prague and releases it as open source. Version 5.5.0 is the last.</li>
     <li><b>The bridge</b>Gary Yellen's fork brings the code to Python 3.9 and current libraries, and adds CSV import.</li>
@@ -131,7 +142,7 @@
 </section>
 
 <section id="cite">
-  <h2>Cite it in your paper</h2>
+  <h2>How to cite</h2>
   <div class="cites">
     <div><h3>mMassX</h3>
       <blockquote id="cite-x">Drahník, L. &amp; mMassX contributors. mMassX: A continuation of the mMass project for mass spectrometric data analysis. URL https://github.com/SCIENCE-OPEN/mmassx.</blockquote>
