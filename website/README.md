@@ -6,7 +6,7 @@ Plain HTML, CSS and JavaScript. There is no build step: open `index.html` in a b
 |---|---|
 | `index.html` | All text and links |
 | `style.css` | Colors (at the top) and layout |
-| `site.js` | The zoomable spectrum, the list of libraries, and the lookup of the newest release |
+| `site.js` | The carousel, the zoomable spectrum, the list of libraries, and the lookup of the newest release |
 | `spectrum.js` | The lysozyme peptides of the spectrum, calculated with `mspy` |
 | `img/` | Screenshots of mMassX and the program's icon |
 | `fonts/` | Besley and Libre Franklin, served from here so that no visitor data goes to a font service |
@@ -30,6 +30,7 @@ The site then appears at https://science-open.github.io/mmassx/. A domain of you
 
 - Windows download: the page asks GitHub for the newest release and links to its `.exe`. If GitHub does not answer, the links in `index.html` are used.
 - Linux download: as soon as a release has an `.AppImage` attached, the page offers it.
+- News: the line in the red bar is at the top of `index.html`.
 - Libraries: add a line to `LIBRARIES` in `site.js`.
 
 ## Credits

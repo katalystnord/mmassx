@@ -25,90 +25,16 @@ figcaption{margin-top:12px;font-size:16px;line-height:1.5;color:var(--soft)}
 figcaption b{color:var(--ink)}
 :focus-visible{outline:3px solid var(--brass);outline-offset:3px}
 
-header,section,footer{padding-inline:max(16px,calc((100vw - 1240px)/2),4vw)}
-section{padding-block:clamp(32px,4vw,52px)}
-.lead{font-size:19px;color:var(--soft);margin-bottom:32px}
-.small{font-size:15px;color:var(--soft)}
-.button,button{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border:0;border-radius:6px;font:600 16px/1.2 "Libre Franklin",system-ui,sans-serif;text-decoration:none;cursor:pointer;background:var(--brass);color:var(--brass-ink)}
-.button:hover,button:hover{filter:brightness(1.08)}
-
-header{display:flex;align-items:center;gap:8px 32px;flex-wrap:wrap;padding-block:12px}
-header p{margin:0;font-size:19px}
-.brand{display:flex;align-items:center;gap:10px;font:700 28px Besley,Georgia,serif;color:var(--link);text-decoration:none}
-nav{scrollbar-width:none;position:sticky;top:0;z-index:5;display:flex;overflow-x:auto;background:var(--strip);padding-inline:max(0px,calc((100vw - 1240px)/2 - 16px),calc(4vw - 16px))}
-nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:12px 16px}
-nav a:hover,nav a:focus-visible{box-shadow:inset 0 -4px var(--brass);outline-offset:-3px}
-
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:40px;color:#2a1410;background:linear-gradient(100deg,#8d8b8a,#d9d7d6 55%,#fbfafa)}
-.hero .shot img{box-shadow:8px 10px 18px #0007}
-.hero>div{text-align:center}
-.hero h1{display:flex;align-items:center;justify-content:center;gap:18px;font-family:Besley,Georgia,serif;font-size:clamp(40px,5vw,64px)}
-.hero h1 img{width:clamp(70px,8vw,112px)}
-.hero p{margin:14px auto 22px;font-size:24px;font-weight:600}
-.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-
-#about{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
-#about p:first-child{margin-top:0}#about p{max-width:none}
-#about h2{font-size:24px}
-#about ol{margin:14px 0 0;padding-left:1.4em}
-#about li{padding:4px 0}#about li::marker{font-weight:700;color:var(--link)}
-.name{font-family:Besley,Georgia,serif;color:var(--link)}
-
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;margin-top:28px}
-.grid a{display:block;aspect-ratio:5/3;overflow:hidden;background:#fff;box-shadow:5px 6px 12px #0006}
-.grid img{width:100%;height:100%;object-fit:cover;object-position:left top}
-.try .spectrum{margin-top:24px}
-#formats ul{columns:2;column-gap:48px;margin:20px 0 0;padding-left:1.2em}
-#formats li{padding:5px 0;break-inside:avoid}#formats li::marker{color:var(--link)}
-
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.spectrum{background:#fff;color:#2a1410;border:1px solid #cfc8c5;padding:16px 20px 18px;box-shadow:5px 6px 12px #0004}
-.spectrum figcaption{color:#6a514b;font-size:15px;margin-top:4px}
-.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px}
-.bar div{display:flex;flex-wrap:wrap;gap:6px}
-.bar button{background:#f3e9e5;color:#4d0f09;min-height:44px;padding:8px 14px}
-.bar button[aria-pressed=true]{background:#4d0f09;color:#fff}
-#readout{font-size:15px;color:#6a514b;font-variant-numeric:tabular-nums}
-#plot{display:block;width:100%;height:clamp(230px,31vw,340px);cursor:crosshair;touch-action:pan-y;user-select:none}
-#plot text{font:13px "Libre Franklin",system-ui,sans-serif;fill:#6a514b}
-#plot .peak{fill:#2a1410;font-weight:600;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
-#plot .note{fill:#8c1f10;font-weight:700;font-size:16px}
-
-.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:36px 0 44px}
-.tools ul{list-style:none;margin:0;padding:0;border-top:3px solid var(--bar)}
-.tools li{padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
-#libraries{background:light-dark(#f8f1ee,#2b130e)}
-#bars a{display:grid;grid-template-columns:150px minmax(0,1fr) 5.2em;gap:4px 20px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
-#bars a:hover b{text-decoration:underline}
-#bars b{font-size:18px}
-#bars i{display:block;height:14px;background:var(--bar);border-radius:0 3px 3px 0;margin-bottom:5px}
-#bars span{font-size:16px;color:var(--soft);line-height:1.4;display:block}
-#bars em{font-style:normal;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
-
-#download{background:var(--red);color:#fff}
-#download .three{margin:36px 0 28px}
-#download .three>div{display:flex;flex-direction:column;align-items:flex-start;border-top:3px solid var(--brass);padding-top:18px}
-#download .three p{margin:0 0 20px;flex:1}
-#download>p{display:flex;flex-wrap:wrap;gap:10px 28px}
-#download>p a{color:#fff}
-
-#story ol{list-style:none;margin:36px 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
-#story li b{display:block;font-size:20px;color:var(--link);padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid var(--line)}
-#cite{padding-top:0}
-.cites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:28px}
-.cites>div{display:flex;flex-direction:column;align-items:flex-start}
-blockquote{margin:0 0 18px;flex:1;overflow-wrap:anywhere}
-
-footer{background:var(--red);color:#f7e3dc;padding-block:28px;font-size:15px}
-footer p{margin:6px 0;max-width:none}footer a{color:#fff}
+header,section,footer{background:#000;color:#ddd;padding-block:16px;font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px}
+footer a{color:#fff}
 
 @media(max-width:900px){
-  .tools,#story ol,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  #about,#download .three{grid-template-columns:minmax(0,1fr)}
+  #story ol,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #about,#download .three,.hero,.highlight{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:600px){
-  .hero,.grid,.tools,#story ol,.cites{grid-template-columns:minmax(0,1fr)}
-  #formats ul{columns:1}
+  .grid,#story ol,.cites{grid-template-columns:minmax(0,1fr)}
+  nav{margin-left:0;gap:0 18px}
   .spectrum{padding:12px 12px 14px}
   #bars a{grid-template-columns:minmax(0,1fr) auto}#bars a>div{grid-column:1/-1;grid-row:2}
 }

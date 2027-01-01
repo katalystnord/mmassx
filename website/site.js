@@ -112,6 +112,31 @@
   size.observe(svg);
 }
 
+// The carousel: a row that scrolls sideways, one screenshot every 5 seconds
+// until the visitor touches it
+{
+  const row = document.getElementById('slides'), dots = document.getElementById('dots'), pause = document.getElementById('slide-pause');
+  const count = row.children.length, here = () => Math.round(row.scrollLeft / row.clientWidth);
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !still.matches, held = false;
+  dots.innerHTML = '<i></i>'.repeat(count);
+  const mark = () => [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === here()));
+  const show = i => row.scrollTo({left: (i + count) % count * row.clientWidth, behavior: still.matches ? 'auto' : 'smooth'});
+  const play = on => { playing = on; pause.textContent = on ? 'Pause' : 'Play'; };
+  play(playing); mark();
+  row.addEventListener('scroll', mark, {passive: true});
+  for (const [name, on] of [['pointerenter', true], ['pointerleave', false], ['focusin', true], ['focusout', false]]) row.addEventListener(name, () => held = on);
+  row.addEventListener('pointerdown', () => play(false));
+  row.addEventListener('keydown', e => {
+    const step = {ArrowLeft: -1, ArrowRight: 1}[e.key];
+    if (step) { e.preventDefault(); play(false); show(here() + step); }
+  });
+  document.getElementById('slide-back').addEventListener('click', () => { play(false); show(here() - 1); });
+  document.getElementById('slide-next').addEventListener('click', () => { play(false); show(here() + 1); });
+  pause.addEventListener('click', () => play(!playing));
+  setInterval(() => { if (playing && !held && !document.hidden) show(here() + 1); }, 5000);
+}
+
 // Libraries published at https://huggingface.co/SCIENCE-OPEN
 {
   const LIBRARIES = [
