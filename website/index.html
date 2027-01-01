@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mMassX</title>
+<meta name="claude:search" content="Website of mMassX, the free and open source mass spectrometry program that continues mMass. Visitors zoom into a real calculated spectrum, see the program at work, and download it. Deep red and brass, after the 1 Da weight in the program's icon.">
+<meta name="description" content="mMassX is free, open source software for viewing, processing and interpreting mass spectra. It continues mMass on Python 3.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="32" height="32">mMassX</a>
+  <nav>
+    <a href="#work">See it work</a>
+    <a href="#tools">Tools</a>
+    <a href="#libraries">Libraries</a>
+    <a href="#cite">Cite</a>
+    <a href="https://github.com/SCIENCE-OPEN/mmassx">GitHub</a>
+    <a class="get" href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="intro">
+    <div>
+      <h1>Open a mass spectrum and work out what is in it</h1>
+      <p>mMassX is a free desktop program for viewing, processing and interpreting mass spectra. It is mMass, continued: the tool many labs already know, running on Python 3 and open to everyone.</p>
+      <p class="actions">
+        <a class="button" id="main-download" href="https://github.com/SCIENCE-OPEN/mmassx/releases/download/v6.0.1/mmassx-6.0.1.exe">Download for Windows</a>
+        <a href="#download">Linux, macOS and source</a>
+      </p>
+    </div>
+    <img class="weight" src="img/weight.webp" alt="The mMass icon: a brass calibration weight marked 1 Da" width="420" height="460">
+  </div>
+  <figure class="spectrum">
+    <div class="bar">
+      <div role="group" aria-label="Zoom">
+        <button id="view-all" aria-pressed="true">Whole spectrum</button>
+        <button id="view-peptide" aria-pressed="false">One peptide</button>
+        <button id="view-dalton" aria-pressed="false">One dalton</button>
+      </div>
+      <output id="readout">Drag across the spectrum to zoom in</output>
+    </div>
+    <svg id="plot" role="img" aria-label="Calculated mass spectrum of a tryptic digest of hen egg lysozyme, twelve peptides between m/z 874 and 2508"></svg>
+    <figcaption>Hen egg lysozyme cut with trypsin. Masses and isotope patterns calculated by mMassX; peak heights are illustrative.</figcaption>
+  </figure>
+</section>
+
+<section id="work">
+  <h2>From a raw spectrum to named peptides</h2>
+  <p class="lead">The same lysozyme digest in the program, with simulated noise added. Nothing here needs a script or a server.</p>
+  <figure class="wide">
+    <a href="img/main.png"><img src="img/main.png" alt="mMassX main window: documents and matched peptides on the left, labeled spectrum in the middle, peak list on the right" width="1440" height="860"></a>
+    <figcaption><b>Open the file.</b> Documents on the left, the spectrum in the middle, the peak list on the right. Peak picking and deisotoping leave twelve peaks, one for each peptide.</figcaption>
+  </figure>
+  <div class="three">
+    <figure>
+      <a href="img/isotopes.png"><img loading="lazy" src="img/isotopes.png" alt="Zoomed view of one isotope pattern at m/z 1325.63" width="1036" height="740"></a>
+      <figcaption><b>Zoom to the isotopes.</b> The monoisotopic peak is found and labeled with its mass and charge.</figcaption>
+    </figure>
+    <figure>
+      <a href="img/digest.png"><img loading="lazy" src="img/digest.png" alt="Protein Digest panel with matched peptides in green" width="786" height="392"></a>
+      <figcaption><b>Digest the protein.</b> Paste a sequence, choose an enzyme and modifications, and matched peptides turn green.</figcaption>
+    </figure>
+    <figure>
+      <a href="img/match.png"><img loading="lazy" src="img/match.png" alt="Match panel plotting mass error against m/z" width="673" height="312"></a>
+      <figcaption><b>Check the error.</b> See how far each match is off, then calibrate the spectrum from the same matches.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="caffeine">
+  <div>
+    <h2>One mass in, one formula out</h2>
+    <p>Type <i>m/z</i>&nbsp; 195.0877 into Mass to Formula with a 5 ppm tolerance. The composition rules leave a single answer: C<sub>8</sub>H<sub>10</sub>N<sub>4</sub>O<sub>2</sub>, the formula of caffeine.</p>
+    <p>Mass Calculator then draws the isotope pattern that formula should give, ready to compare with your own spectrum.</p>
+  </div>
+  <a href="img/formula.png"><img loading="lazy" src="img/formula.png" alt="Mass to Formula panel: 195.0877 gives C8H10N4O2 with an error of 0.2 ppm" width="759" height="374"></a>
+  <a href="img/calculator.png"><img loading="lazy" src="img/calculator.png" alt="Isotopic pattern of C8H10N4O2 with peaks at 195.09, 196.09 and 197.09" width="822" height="392"></a>
+</section>
+
+<section id="tools">
+  <h2>What is in the toolbox</h2>
+  <div class="tools">
+    <div><h3>Clean up spectra</h3><ul>
+      <li>Baseline correction and smoothing</li><li>Peak picking, deisotoping, deconvolution</li><li>Linear, quadratic and cubic calibration</li><li>Saved presets and batch processing</li></ul></div>
+    <div><h3>Work with proteins</h3><ul>
+      <li>Sequence editor with modifications</li><li>Digestion and peptide fragmentation</li><li>Peak differences for de novo sequencing</li><li>Search forms for Mascot and Protein Prospector</li></ul></div>
+    <div><h3>Identify compounds</h3><ul>
+      <li>Search whole compound libraries at once</li><li>Adducts, including 2M ions</li><li><sup>13</sup>C and <sup>15</sup>N labeled variants</li><li>FMP-10 and AMPP derivatives</li></ul></div>
+    <div><h3>Calculate and compare</h3><ul>
+      <li>Mass, formula and isotope pattern</li><li>Mass defect and Kendrick plots</li><li>Envelope fit and spectrum generator</li><li>Peak list comparison</li></ul></div>
+  </div>
+  <h3>Files it reads</h3>
+  <p class="formats"><span>mzML</span><span>mzXML</span><span>mzData</span><span>MGF</span><span>mSD, the mMass format</span><span>Plain text (XY)</span><span>FASTA sequences</span><span>Bruker data on Windows, through Bruker's CompassXport</span></p>
+</section>
+
+<section id="libraries">
+  <h2>Compound libraries, tested with mMassX</h2>
+  <p class="lead">Each one is a public dataset on Hugging Face, read and checked by the program's own compound reader. Open a library to see its source, version and license.</p>
+  <div id="bars"></div>
+  <p class="small">Number of compounds in each library on January 1, 2027. The libraries overlap, so the numbers do not add up to a total. mMassX 6.0.1 already comes with HMDB v5.</p>
+</section>
+
+<section id="download">
+  <h2>Download mMassX <span id="version">6.0.1</span></h2>
+  <div class="three">
+    <div><h3>Windows</h3><p>One file, nothing to install. Download it and start it.</p>
+      <a class="button" id="win" href="https://github.com/SCIENCE-OPEN/mmassx/releases/download/v6.0.1/mmassx-6.0.1.exe"><span>Download .exe (<span id="win-size">72</span> MB)</span></a></div>
+    <div><h3>Linux</h3><p id="linux-text">An AppImage will be attached to the next release. Until then, take the latest test build; GitHub asks you to sign in for it.</p>
+      <a class="button" id="linux" href="https://github.com/SCIENCE-OPEN/mmassx/actions/workflows/build-appimage.yml">Get the test build</a></div>
+    <div><h3>macOS and source</h3><p>Install from source with conda or pip on Python 3.9 or newer. There is no ready-made macOS app yet.</p>
+      <a class="button" href="https://github.com/SCIENCE-OPEN/mmassx#installation">Read the instructions</a></div>
+  </div>
+  <p><a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/User%20Guide.pdf">User's Guide (PDF)</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/changelog.md">What changed</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/releases">All releases</a></p>
+</section>
+
+<section id="story">
+  <h2>Twenty years of one useful program</h2>
+  <ol>
+    <li><b>2005 to 2013</b>Martin Strohalm writes mMass in Prague and releases it as open source. Version 5.5.0 is the last.</li>
+    <li><b>The bridge</b>Gary Yellen's fork brings the code to Python 3.9 and current libraries, and adds CSV import.</li>
+    <li><b>2025</b>Lukáš Drahník, František Malinka, Marta Kaliaeva and Lukáš Kučera release mMassX 6, with a much larger compound search.</li>
+    <li><b>Now</b>Developed in the open at SCIENCE-OPEN. Bug reports, ideas and pull requests are welcome.</li>
+  </ol>
+  <p><a class="button" href="https://github.com/SCIENCE-OPEN/mmassx/issues">Report a bug or ask a question</a></p>
+</section>
+
+<section id="cite">
+  <h2>Cite it in your paper</h2>
+  <div class="cites">
+    <div><h3>mMassX</h3>
+      <blockquote id="cite-x">Drahník, L. &amp; mMassX contributors. mMassX: A continuation of the mMass project for mass spectrometric data analysis. URL https://github.com/SCIENCE-OPEN/mmassx.</blockquote>
+      <button data-copy="cite-x">Copy citation</button></div>
+    <div><h3>The original mMass</h3>
+      <blockquote id="cite-m">Strohalm, M., Kavan, D., Novák, P., Volný, M. &amp; Havlíček, V. mMass 3: A Cross-Platform Software Environment for Precise Analysis of Mass Spectrometric Data. Analytical Chemistry 82 (11), 4648-4651 (2010). https://doi.org/10.1021/ac100818g</blockquote>
+      <button data-copy="cite-m">Copy citation</button></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>mMassX is free software under the <a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/license.txt">GNU General Public License, version 3</a>. Original mMass, copyright 2005-2013 Martin Strohalm.</p>
+  <p>For research use only. Not for use in diagnostic procedures.</p>
+</footer>
+
+<script src="spectrum.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

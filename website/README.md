@@ -1,0 +1,30 @@
+# mMassX website
+
+Plain HTML, CSS and JavaScript. There is no build step: open `index.html` in a browser to see it.
+
+| File | What it is |
+|---|---|
+| `index.html` | All text and links |
+| `style.css` | Colors (at the top) and layout |
+| `site.js` | The zoomable spectrum, the list of libraries, and the lookup of the newest release |
+| `spectrum.js` | The lysozyme peptides of the spectrum, calculated with `mspy` |
+| `img/` | Screenshots of mMassX and the program's icon |
+| `fonts/` | Besley and Libre Franklin, served from here so that no visitor data goes to a font service |
+
+## Publishing it with GitHub Pages
+
+1. In the repository, open Settings, then Pages, and set Source to "GitHub Actions".
+2. Run the workflow "Publish website" from the Actions tab. After that it runs by itself whenever something in `website/` changes on `master`.
+
+The site then appears at https://science-open.github.io/mmassx/. A domain of your own can be added on the same Pages settings screen.
+
+## Keeping it up to date
+
+- Windows download: the page asks GitHub for the newest release and links to its `.exe`. If GitHub does not answer, the links in `index.html` are used.
+- Linux download: as soon as a release has an `.AppImage` attached, the page offers it.
+- Libraries: add a line to `LIBRARIES` in `site.js`.
+
+## Credits
+
+- Screenshots show a simulated spectrum of a tryptic digest of hen egg lysozyme C. Masses and isotope patterns were calculated with `mspy`; peak heights and noise are invented.
+- [Besley](https://github.com/indestructible-type/Besley) and [Libre Franklin](https://github.com/googlefonts/Libre-Franklin) are used under the SIL Open Font License; the license texts are in `fonts/`.
