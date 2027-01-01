@@ -36,5 +36,5 @@ The site then appears at https://science-open.github.io/mmassx/. A domain of you
 
 ## Credits
 
-- Screenshots show simulated spectra: tryptic digests of hen egg lysozyme C and horse cytochrome c, and a mix of metabolites. Masses and isotope patterns were calculated with `mspy`; peak heights and noise are invented.
+- Screenshots show simulated spectra: tryptic digests of hen egg lysozyme C and horse cytochrome c, intact bovine ubiquitin, the fragments and the deuterated form of one lysozyme peptide, and a mix of metabolites. Masses and isotope patterns were calculated with `mspy`; peak heights and noise are invented.
 - [Besley](https://github.com/indestructible-type/Besley) and [Libre Franklin](https://github.com/googlefonts/Libre-Franklin) are used under the SIL Open Font License; the license texts are in `fonts/`.
