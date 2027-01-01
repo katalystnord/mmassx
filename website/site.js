@@ -134,7 +134,38 @@
   document.getElementById('slide-back').addEventListener('click', () => { play(false); show(here() - 1); });
   document.getElementById('slide-next').addEventListener('click', () => { play(false); show(here() + 1); });
   pause.addEventListener('click', () => play(!playing));
-  setInterval(() => { if (playing && !held && !document.hidden) show(here() + 1); }, 5000);
+  setInterval(() => { if (playing && !held && !document.hidden && !document.getElementById('viewer').open) show(here() + 1); }, 5000);
+}
+
+// Click a screenshot to enlarge it; arrows step through all of them.
+// Without JavaScript, or with Ctrl+click, the links open the picture itself.
+{
+  const viewer = document.getElementById('viewer'), image = document.getElementById('viewer-image'), text = document.getElementById('viewer-text');
+  const links = [...document.querySelectorAll('.carousel li a, .grid a')];
+  let current = 0;
+  const show = i => {
+    current = (i + links.length) % links.length;
+    const link = links[current], small = link.querySelector('img'), caption = link.parentElement.querySelector('figcaption');
+    image.src = link.href;
+    image.alt = small.alt;
+    // small panels grow to at most one and a half times their size, to stay sharp
+    image.style.width = small.getAttribute('width') * 1.5 + 'px';
+    text.textContent = caption ? caption.textContent : small.alt;
+  };
+  links.forEach((link, i) => link.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    show(i);
+    viewer.showModal();
+  }));
+  document.getElementById('viewer-close').addEventListener('click', () => viewer.close());
+  document.getElementById('viewer-back').addEventListener('click', () => show(current - 1));
+  document.getElementById('viewer-next').addEventListener('click', () => show(current + 1));
+  viewer.addEventListener('click', e => { if (!e.target.closest('button, img')) viewer.close(); });
+  viewer.addEventListener('keydown', e => {
+    const step = {ArrowLeft: -1, ArrowRight: 1}[e.key];
+    if (step) { e.preventDefault(); show(current + step); }
+  });
 }
 
 // Libraries published at https://huggingface.co/SCIENCE-OPEN

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>mMassX</title>
-<meta name="claude:search" content="Website of mMassX, the free and open source mass spectrometry program that continues mMass. Visitors zoom into a real calculated spectrum, see the program at work, and download it. White and blue with a green news bar, a carousel of screenshots and a brass weight as the icon.">
+<meta name="claude:search" content="Website of mMassX, the free and open source mass spectrometry program that continues mMass. Visitors zoom into a real calculated spectrum, see the program at work, and download it. Deep blue and white with a green news bar, a carousel of screenshots and a brass weight as the icon.">
 <meta name="description" content="mMassX is free, open source software for viewing, processing and interpreting mass spectra. It continues mMass on Python 3.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="img/icon.png">
@@ -31,10 +31,11 @@
 <section class="hero">
   <div class="carousel" role="group" aria-roledescription="carousel" aria-label="Screenshots of mMassX">
     <ul id="slides" tabindex="0">
-      <li><a href="img/window-main.png"><img src="img/window-main.png" alt="The main window: a lysozyme digest with twelve matched peptides" width="1440" height="860"></a></li>
-      <li><a href="img/window-digest.png"><img src="img/window-digest.png" alt="Protein Digest and Match, open over the spectrum" width="1440" height="860"></a></li>
-      <li><a href="img/window-isotopes.png"><img src="img/window-isotopes.png" alt="Zoomed in on the isotopes of one peptide" width="1440" height="860"></a></li>
-      <li><a href="img/window-compounds.png"><img src="img/window-compounds.png" alt="Compounds Search with the HMDB library" width="1440" height="860"></a></li>
+      <li><a href="img/window-main.webp"><img src="img/window-main.webp" alt="Two digests compared: lysozyme above, cytochrome c below" width="1600" height="900"></a></li>
+      <li><a href="img/window-digest.webp"><img src="img/window-digest.webp" alt="Protein Digest and Match, open over the spectrum" width="1600" height="900"></a></li>
+      <li><a href="img/window-compounds.webp"><img src="img/window-compounds.webp" alt="Compounds Search: a metabolite mix matched against HMDB" width="1600" height="900"></a></li>
+      <li><a href="img/window-isotopes.webp"><img src="img/window-isotopes.webp" alt="Zoomed in on the isotopes of one peptide" width="1600" height="900"></a></li>
+      <li><a href="img/window-formula.webp"><img src="img/window-formula.webp" alt="Mass to Formula and the isotope pattern of caffeine" width="1600" height="900"></a></li>
     </ul>
     <div class="controls">
       <button id="slide-back" aria-label="Previous screenshot">&#8249;</button>
@@ -78,14 +79,14 @@
 <section id="screenshots">
   <h2>Screenshots</h2>
   <div class="grid">
-    <figure><a href="img/digest.png"><img loading="lazy" src="img/digest.png" alt="The Protein Digest panel" width="786" height="392"></a><figcaption><b>Protein Digest.</b> Peptides found in the spectrum turn green.</figcaption></figure>
-    <figure><a href="img/match.png"><img loading="lazy" src="img/match.png" alt="The Match panel" width="673" height="312"></a><figcaption><b>Match.</b> The mass error of each match, ready for calibration.</figcaption></figure>
-    <figure><a href="img/compounds.png"><img loading="lazy" src="img/compounds.png" alt="The Compounds Search panel" width="1237" height="658"></a><figcaption><b>Compounds Search.</b> A whole library at once, with adducts and labeled variants.</figcaption></figure>
-    <figure><a href="img/formula.png"><img loading="lazy" src="img/formula.png" alt="The Mass to Formula panel" width="759" height="374"></a><figcaption><b>Mass to Formula.</b> 195.0877 at 5 ppm gives one answer: the formula of caffeine.</figcaption></figure>
-    <figure><a href="img/calculator.png"><img loading="lazy" src="img/calculator.png" alt="The Mass Calculator panel" width="822" height="392"></a><figcaption><b>Mass Calculator.</b> The isotope pattern expected for that formula.</figcaption></figure>
-    <figure><a href="img/massdefect.png"><img loading="lazy" src="img/massdefect.png" alt="The Mass Defect Plot panel" width="801" height="392"></a><figcaption><b>Mass Defect Plot.</b> Related compounds line up; Kendrick plots are included.</figcaption></figure>
+    <figure><a href="img/digest.webp"><img loading="lazy" src="img/digest.webp" alt="The Protein Digest panel" width="786" height="392"></a><figcaption><b>Protein Digest.</b> Peptides found in the spectrum turn green.</figcaption></figure>
+    <figure><a href="img/match.webp"><img loading="lazy" src="img/match.webp" alt="The Match panel" width="673" height="312"></a><figcaption><b>Match.</b> The mass error of each match, ready for calibration.</figcaption></figure>
+    <figure><a href="img/compounds.webp"><img loading="lazy" src="img/compounds.webp" alt="The Compounds Search panel" width="1237" height="658"></a><figcaption><b>Compounds Search.</b> A whole library at once, with adducts and labeled variants.</figcaption></figure>
+    <figure><a href="img/formula.webp"><img loading="lazy" src="img/formula.webp" alt="The Mass to Formula panel" width="759" height="374"></a><figcaption><b>Mass to Formula.</b> 195.0877 at 5 ppm gives one answer, caffeine, and the isotope pattern agrees.</figcaption></figure>
+    <figure><a href="img/calculator.webp"><img loading="lazy" src="img/calculator.webp" alt="The Mass Calculator panel" width="822" height="392"></a><figcaption><b>Mass Calculator.</b> The isotope pattern expected for that formula.</figcaption></figure>
+    <figure><a href="img/massdefect.webp"><img loading="lazy" src="img/massdefect.webp" alt="The Mass Defect Plot panel" width="801" height="392"></a><figcaption><b>Mass Defect Plot.</b> Related compounds line up; Kendrick plots are included.</figcaption></figure>
   </div>
-  <p class="small">The lysozyme spectrum is simulated.</p>
+  <p class="small">The spectra in the screenshots are simulated.</p>
 </section>
 
 <section class="highlight">
@@ -130,18 +131,7 @@
     <div><h3>macOS and source</h3><p>Install from source with conda or pip on Python 3.9 or newer. There is no ready-made macOS app yet.</p>
       <a class="button" href="https://github.com/SCIENCE-OPEN/mmassx#installation">Read the instructions</a></div>
   </div>
-  <p><a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/User%20Guide.pdf">Manual (PDF)</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/changelog.md">What changed</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/releases">All releases</a></p>
-</section>
-
-<section id="story">
-  <h2>History</h2>
-  <ol>
-    <li><b>2005 to 2013</b>Martin Strohalm writes mMass in Prague and releases it as open source. Version 5.5.0 is the last.</li>
-    <li><b>The bridge</b>Gary Yellen's fork brings the code to Python 3.9 and current libraries, and adds CSV import.</li>
-    <li><b>2025</b>Lukáš Drahník, František Malinka, Marta Kaliaeva and Lukáš Kučera release mMassX 6, with a much larger compound search.</li>
-    <li><b>Now</b>Developed in the open at SCIENCE-OPEN. Bug reports, ideas and pull requests are welcome.</li>
-  </ol>
-  <p><a class="button" href="https://github.com/SCIENCE-OPEN/mmassx/issues">Report a bug or ask a question</a></p>
+  <p><a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/User%20Guide.pdf">Manual (PDF)</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/changelog.md">What changed</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/releases">All releases</a> <a href="https://github.com/SCIENCE-OPEN/mmassx/issues">Report a bug or ask a question</a></p>
 </section>
 
 <section id="cite">
@@ -158,10 +148,18 @@
 </main>
 
 <footer>
-  <span>mMassX, free software under the <a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/license.txt">GNU GPL v3</a></span>
-  <span>Original mMass &copy; 2005-2013 Martin Strohalm</span>
-  <span>For research use only, not for diagnostic procedures</span>
+  <span>Free software, <a href="https://github.com/SCIENCE-OPEN/mmassx/blob/master/license.txt">GNU GPL v3</a></span>
+  <span>&copy; 2005-2013 Martin Strohalm, 2022-2026 Gary Yellen, Lukáš Drahník and contributors</span>
+  <span>For research use only, not for diagnostics</span>
 </footer>
+
+<dialog id="viewer" aria-label="Enlarged screenshot">
+  <button id="viewer-close">Close</button>
+  <button id="viewer-back" aria-label="Previous screenshot">&#8249;</button>
+  <figure><img id="viewer-image" alt=""></figure>
+  <button id="viewer-next" aria-label="Next screenshot">&#8250;</button>
+  <p id="viewer-text" aria-live="polite"></p>
+</dialog>
 
 <script src="spectrum.js"></script>
 <script src="site.js"></script>
